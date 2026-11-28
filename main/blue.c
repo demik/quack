@@ -462,6 +462,9 @@ static void blue_h_init(void) {
 	blue_pointers = 0;
 	xTaskCreatePinnedToCore(blue_scan, "blue_scan", 6 * 1024, NULL, 2, NULL, 0);
 
+	/* avoid phy_wait_freq_hw_hop_done is not implemented spam from 5.5.6+ */
+	esp_log_level_set("phy_comm", ESP_LOG_INFO);
+
 	/* bluetooth stack ready at this point, initialise wii stuff there */
 	wii_init();
 }

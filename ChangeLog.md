@@ -1,3 +1,13 @@
+## v1.5.2
+- update to ESP-IDF v5.5.6
+	- fixes regression in IDFGH-17363
+- running esp-idf.py erase_flash is recommended before update
+
+## v1.5.1
+- update to ESP-IDF v5.5.5
+	- needs custom patch because issue IDFGH-17363
+- not released due to failed pairing tests
+
 ## v1.5.0
 - update to ESP-IDF v5.5.4
 	- https://github.com/espressif/esp-idf/releases/tag/v5.5.4
@@ -5,6 +15,7 @@
 - 1.5.x series is compatible with 1.3 to 1.5 PCBs (EDA subfolder)
 - new bespoke ADB RX driver has been developed based on the legacy RMT driver
 	- the functionality is the same as the v1.4 one but it's more SDK future proof
+- release was only distributed to select sources due to too much changes
 
 ## v1.4.11
 - update to ESP-IDF v5.4.2
