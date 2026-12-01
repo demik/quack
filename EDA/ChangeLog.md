@@ -5,7 +5,7 @@
 - replaced LBSS84LT1G by SI2301CDS-T1-GE3
 - Silkscreen improvements
 - Routing improvements
-- Upgraded Project for KiCad 9.0 with glue libraries
+- Upgraded Project for KiCad 10.0 with glue libraries
 
 ## PCB 1.4
 - added resistor on pulldown to match 68040 Macs.

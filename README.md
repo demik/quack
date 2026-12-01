@@ -49,6 +49,7 @@ A dongle that allows various retro systems to use the `Apple Desktop Bus` as wel
 [License]: LICENSE
 [PCB]: EDA/ChangeLog.md
 [CI]: https://github.com/demik/quack/actions/workflows/idf.yml
+[ITXPlus]: https://github.com/max234252/ITXPlus
 [OSHintosh]: https://github.com/DosFox1/OSHintosh
 
 <!-------------------------------[ Badges ]----------------------------------->

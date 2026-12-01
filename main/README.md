@@ -2,9 +2,7 @@
 
 ### Supported SDK versions:
 
-The code is designed to be build with ESP-IDF SDK version 5.5.2. To workaround some patchs or limitations of this specific release, you need to apply the patch located in the SDK subfolder
-
-### Unsupported mouse conversions:
+The code is designed to be build with ESP-IDF SDK version 5.5.6. To workaround some patchs or limitations of this specific release, you need to apply the patch located in the SDK subfolder
 
 Functions are grouped into "domains" in different files. Each functions has a prefix for its own domain.
 For example, adb_init() is the init function for the ADB Bus and is located in the adb.c source file.
@@ -16,6 +14,7 @@ List of relevant files:
 - gpio.* raw GPIO related functions
 - led.* LED related functions
 - m4848.h Header for Apple Hockey Puck mouse over Bluetooth emulation
+- mighty.* Apple Mighty Mouse driver shim
 - main.c Everything start here
-- quad.c Quadrature related functions (mouse port)
+- quad.* Quadrature related functions (mouse port)
 - wii.* Wiimote driver

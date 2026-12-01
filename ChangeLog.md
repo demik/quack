@@ -1,7 +1,7 @@
 ## v1.5.2
 - update to ESP-IDF v5.5.6
 	- fixes regression in IDFGH-17363
-- running esp-idf.py erase_flash is recommended before update
+- running esp-idf.py erase_flash is recommended before updating
 
 ## v1.5.1
 - update to ESP-IDF v5.5.5
