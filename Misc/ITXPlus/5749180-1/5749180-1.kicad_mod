@@ -1,0 +1,261 @@
+(footprint "5749180-1"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "TE Connectivity 5749180-1 PS/2 connector")
+	(tags "Connector")
+	(property "Reference" "J**"
+		(at 0.841 -7.62 0)
+		(layer "F.SilkS")
+		(uuid "4b086f7a-ef03-41e3-993c-09d51c2a1a24")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "5749180-1"
+		(at -0.399 10.362 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "1680ae52-5c18-4ef3-bedd-181be3061147")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.mouser.fr/datasheet/3/80/33/ENG_CD_5749180_A1.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2a5cda9a-4034-43bb-b312-7a2636fa53fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "TE Connectivity 5749180-1 PS/2 connector"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "193a3feb-eb3c-456d-b306-4b22d753680b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.76 -9.32)
+		(end -5.76 -5.02)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "330c44a2-98d8-452b-abb1-1992a9c7d40a")
+	)
+	(fp_line
+		(start -5.76 -9.32)
+		(end 8.24 -9.32)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e05dc5fb-51de-4738-a24c-25528cafcb26")
+	)
+	(fp_line
+		(start -5.76 3.51)
+		(end -5.76 -1.02)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "53db7194-625e-47d7-a8aa-a54b6bf583b2")
+	)
+	(fp_line
+		(start 8.24 -9.32)
+		(end 8.24 -5.02)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3b65f91-688e-4287-bc4c-b769ca0a61c5")
+	)
+	(fp_line
+		(start 8.24 3.51)
+		(end -5.76 3.51)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "92699f4b-76b6-46eb-a5d9-8f7f3c4afea4")
+	)
+	(fp_line
+		(start 8.24 3.51)
+		(end 8.24 -1.02)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8291ea61-7fad-4f8d-9d4d-82bc8fd414c4")
+	)
+	(fp_circle
+		(center 2.372 4.073)
+		(end 2.372 4.16396)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d6e4eb73-4abb-41b5-b994-74e0405bb905")
+	)
+	(fp_line
+		(start -5.76 -9.32)
+		(end 8.24 -9.32)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5425d8f5-380c-4a11-999f-0c51770e2ccd")
+	)
+	(fp_line
+		(start -5.76 3.51)
+		(end -5.76 -9.32)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3d81248-49de-4779-ba66-f6af7180f51d")
+	)
+	(fp_line
+		(start 8.24 -9.32)
+		(end 8.24 3.51)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "19bb2144-f16c-4e36-80fe-e53e26d8d5ea")
+	)
+	(fp_line
+		(start 8.24 3.51)
+		(end -5.76 3.51)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91245269-52ab-4c1e-aca1-816581d67766")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.841 1.042 0)
+		(layer "F.Fab")
+		(uuid "bc900f5e-6acd-4131-9e7c-999d556bcba6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -0.06 0)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "414cb53c-8b76-497a-ae55-99ecbd26aa23")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 0)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7c3110bd-3a28-4e0f-9621-b0dfcc91f23b")
+	)
+	(pad "3" thru_hole circle
+		(at -2.11 0)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f5e68c7e-691d-4dd4-8d13-7ad880bd071d")
+	)
+	(pad "4" thru_hole circle
+		(at 4.59 0)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "f0816073-2606-48da-a8a0-add2ad07966f")
+	)
+	(pad "5" thru_hole circle
+		(at -2.11 2.5)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "140cea08-229d-4362-88dd-7f9b59e4db74")
+	)
+	(pad "6" thru_hole circle
+		(at 4.59 2.5)
+		(size 1.47 1.47)
+		(drill 0.97)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "79d821a9-eb92-4544-bae8-67c9b4f9a11d")
+	)
+	(pad "MH1" thru_hole circle
+		(at 1.24 -3.81)
+		(size 3.57 3.57)
+		(drill 2.37)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aa80a42a-c22a-49b2-90ba-ef763fa53233")
+	)
+	(pad "MH2" thru_hole circle
+		(at 8 -3)
+		(size 3.57 3.57)
+		(drill 2.37)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9624402e-db35-4259-a2b6-e4de8cb6340d")
+	)
+	(pad "MH3" thru_hole circle
+		(at -5.52 -3)
+		(size 3.57 3.57)
+		(drill 2.37)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "41a4e55f-6682-46f4-8fb9-8fe85022b205")
+	)
+	(embedded_fonts no)
+	(model "5749180-1.stp"
+		(offset
+			(xyz 0 -0.9200000029 6.489999674)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 0 -180)
+		)
+	)
+)
