@@ -17,9 +17,9 @@ The board is compatible with both the original SMT ITXPlus board as well as the 
 
 ### Differences
 
-Most of the original design (except the mouse part) has been kept identical, if components were still active (minus packaging types)
+Most of the original design of the ports board has been kept identical, unless components that were EOL. Packages were changed as well. The mouse part is modtly identical to the Quack board.
 
-Biggest difference is the serial transceivers which are replaced by a modern RS422 transceiver (26LS30 isn't active anymore) compatible with the Mac Plus logic with slew rate setup for AppleTalk speeds.
+Biggest difference is the serial transceivers which are replaced by a modern RS422 transceiver compatible with the Mac Plus logic with slew rate setup for AppleTalk speeds (26LS30 isn't active anymore).
 
 Here is a table laying out what's different and what's not
 
