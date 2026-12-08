@@ -1,7 +1,7 @@
 
 # Quack Mouse Converter   [![Badge License]][License]&nbsp;[![Badge CI]][CI]
 
-A dongle that allows various retro systems to use the `Apple Desktop Bus` as well as `Bluetooth 2+` mice through their `quadrature` mouse ports.
+A dongle that allows various retro systems to use the _Apple Desktop Bus_ as well as _Bluetooth 2+_ mice through their _quadrature_ mouse ports.
 
 <br>
 <br>
@@ -31,6 +31,7 @@ A dongle that allows various retro systems to use the `Apple Desktop Bus` as wel
 <kbd>&nbsp;&nbsp;Macintosh 128 / 512 / Plus&nbsp;&nbsp;</kbd> 
 <kbd>&nbsp;&nbsp;Apple Lisa&nbsp;&nbsp;</kbd> 
 <kbd>&nbsp;&nbsp;Apple IIc&nbsp;&nbsp;</kbd> 
+<a href="https://github.com/demik/quack/tree/master/Misc/ITXPlus"><kbd>&nbsp;&nbsp;ITXPlus&nbsp;&nbsp;</kbd></a>
 <a href="https://github.com/DosFox1/OSHintosh"><kbd>&nbsp;&nbsp;OSHintosh&nbsp;&nbsp;</kbd></a>
 
 #### Connection Types
@@ -49,8 +50,6 @@ A dongle that allows various retro systems to use the `Apple Desktop Bus` as wel
 [License]: LICENSE
 [PCB]: EDA/ChangeLog.md
 [CI]: https://github.com/demik/quack/actions/workflows/idf.yml
-[ITXPlus]: https://github.com/max234252/ITXPlus
-[OSHintosh]: https://github.com/DosFox1/OSHintosh
 
 <!-------------------------------[ Badges ]----------------------------------->
 
